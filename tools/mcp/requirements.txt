@@ -1,0 +1,4 @@
+mcp==2.2.0
+python-dotenv==1.2.3
+typer==0.27.2
+cryptography==50.0.1
